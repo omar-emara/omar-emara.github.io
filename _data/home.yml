@@ -96,7 +96,7 @@ academic_services:
 # Source: _pages/publications.md (author, venue and link wording kept as-is).
 # "O Emara" in the author list is highlighted automatically.
 publications:
-  - venue: "Under review ICLR 2027"
+  - venue: "arXiv preprint 2026"
     title: "Not All Pairs Align: Caption-Guided Audio-Visual Contrastive Learning"
     authors: "O Emara, N Lu, D Damen, H Doughty"
     takeaway: "Given natural noise in real world data, how can text be used to better separate paired modalities that only partially align semantically?"
